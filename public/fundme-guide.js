@@ -13,7 +13,7 @@
  window.__fmIntroActive=true;
  var st=document.createElement("style");
  st.textContent='#fm-intro{position:fixed;inset:0;z-index:10000;overflow:hidden;background:linear-gradient(180deg,#050B14 0%,#0C1B2E 55%,#1B3550 100%);color:#fff;transition:opacity .7s ease,transform .7s ease}'+
- '#fm-intro.out{opacity:0;transform:scale(1.12);pointer-events:none}'+
+ '#fm-intro.out{opacity:0;pointer-events:none;transition:opacity .45s ease}#fm-intro.out>*{opacity:0!important;transition:opacity .2s ease}#fm-intro.out .cap,#fm-intro.out .skip,#fm-intro.out #fm-cap{opacity:0!important;transition:none!important}'+
  '#fm-intro .aur{position:absolute;left:-10%;right:-10%;top:-8%;height:55%;background:radial-gradient(60% 60% at 30% 40%,rgba(94,234,212,.2),transparent 70%),radial-gradient(50% 55% at 72% 30%,rgba(124,160,200,.2),transparent 70%);filter:blur(18px);animation:fmaur 9s ease-in-out infinite alternate}'+
  '@keyframes fmaur{from{transform:translateX(-4%) skewX(-4deg)}to{transform:translateX(5%) skewX(5deg)}}'+
  '#fm-intro .fl{position:absolute;top:-12px;border-radius:50%;background:#fff;opacity:.85;animation:fmfall linear infinite}'+
